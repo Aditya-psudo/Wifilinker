@@ -1,0 +1,23 @@
+# Compiled build outputs (covers both /build and /app/build)
+build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Gradle cache & local configuration
+.gradle/
+local.properties
+
+# Android Studio / IntelliJ / VS Code (hidden folders often omitted by tree)
+.idea/
+*.iml
+.vscode/
+.cxx/
+captures/
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+tree.txt
